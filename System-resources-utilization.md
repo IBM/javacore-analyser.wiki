@@ -1,0 +1,1 @@
+The **System resources utilization** section provides charts that visualise CPU consumption and garbage collector activity over time.
