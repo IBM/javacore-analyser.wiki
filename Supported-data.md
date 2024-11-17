@@ -4,7 +4,7 @@ If javcores are in an archived, they need to be packed into one of the supported
 * gz
 * bz2
 * lzma
-* 7z
+* 7z 
 The archive needs to contain at least one javacore for the processing to be successful. 
 At least two javacores are required for performance number, like CPU consumption, to be calculated. If only one javacore is provided, performance data will not be calculated, and verbose gc files will not be processed. 
 
