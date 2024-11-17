@@ -1,7 +1,7 @@
 Performance issues are often high-impact, and high visibility cases. 
 Investigation of performance issues requires analysing a large amount of computer-generated data, like javacores and verbose gc logs, that may not be readily human-readable without extensive experience. Some existing tools do not typically include the ability to compare javacores to get an idea of how the issue progresses over time. For High CPU issues, the CPU usage information cannot be retrieved from a single javacore. Without a tool like Javacore Analyser, this activity requires painstakingly comparing javacores, each with hundreds of threads, by hand. 
 
-Javacore Analyser offers a friendly, fully web-based interface that can be viewed directly from EcuRep. The interface provides:
+Javacore Analyser offers a friendly, fully [web-based interface](https://github.com/IBM/javacore-analyser/wiki/The-Javacore-Analyser-report) that can be viewed directly from EcuRep. The interface provides:
 * an overview of the system configuration
 * overall statistical analysis of CPU and memory consumption
 * drilldown capabilities for individual threads and javacore files
