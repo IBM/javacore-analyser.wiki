@@ -4,6 +4,6 @@ The Javacore Analyser report consists of the following collapsable sections:
 * [System Information](https://github.com/IBM/javacore-analyser/wiki/System-Information)
 * [Intelligent Tips](https://github.com/IBM/javacore-analyser/wiki/Intelligent-tips)
 * [System resource utilization](https://github.com/IBM/javacore-analyser/wiki/System-resources-utilization)
-* Top 10 Blockers
+* [Top 10 Blockers](https://github.com/IBM/javacore-analyser/wiki/Top-10-Blockers)
 * All Threads
 * All Code
